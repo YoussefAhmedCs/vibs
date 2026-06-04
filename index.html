@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Linux Commands</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<nav class="taskbar">
+    <a href="#commands">Commands</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+
+<header class="hero">
+    <div class="hero-text">
+        <h1>Simple Linux Commands</h1>
+        <p>
+            A small guide for learning the basic Linux commands I use when working
+            with files, folders, and terminal projects.
+        </p>
+        <a href="#commands" class="btn">View Commands</a>
+    </div>
+
+    <img
+        class="linux-image"
+        src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg"
+        alt="Linux penguin logo"
+    >
+</header>
+
+<main id="commands" class="commands">
+    <section class="card">
+        <i class="fas fa-folder-open"></i>
+        <h2>pwd</h2>
+        <p>Shows the folder you are currently inside.</p>
+        <div class="terminal">
+            $ pwd<br>
+            /home/user/projects
+        </div>
+    </section>
+
+    <section class="card">
+        <i class="fas fa-list"></i>
+        <h2>ls</h2>
+        <p>Lists the files and folders in the current location.</p>
+        <div class="terminal">
+            $ ls<br>
+            index.html style.css images
+        </div>
+    </section>
+
+    <section class="card">
+        <i class="fas fa-folder"></i>
+        <h2>cd</h2>
+        <p>Moves from one folder to another.</p>
+        <div class="terminal">
+            $ cd my-project
+        </div>
+    </section>
+
+    <section class="card">
+        <i class="fas fa-plus"></i>
+        <h2>mkdir</h2>
+        <p>Creates a new folder.</p>
+        <div class="terminal">
+            $ mkdir website
+        </div>
+    </section>
+
+    <section class="card">
+        <i class="fas fa-file"></i>
+        <h2>touch</h2>
+        <p>Creates a new empty file quickly.</p>
+        <div class="terminal">
+            $ touch notes.txt
+        </div>
+    </section>
+
+    <section class="card">
+        <i class="fas fa-magnifying-glass"></i>
+        <h2>grep</h2>
+        <p>Searches for words inside a file.</p>
+        <div class="terminal">
+            $ grep "error" log.txt
+        </div>
+    </section>
+</main>
+
+<section id="tips" class="info-box">
+    <h2>Small Linux Tips</h2>
+    <ul>
+        <li>Use the up arrow key to repeat your last command.</li>
+        <li>Use clear when the terminal screen gets messy.</li>
+        <li>Check spelling carefully because Linux commands are exact.</li>
+    </ul>
+</section>
+
+<section id="practice" class="practice-box">
+    <h2>Practice Checklist</h2>
+    <label>
+        <input type="checkbox">
+        Open the terminal
+    </label>
+    <label>
+        <input type="checkbox">
+        Run pwd and ls
+    </label>
+    <label>
+        <input type="checkbox">
+        Make a new folder with mkdir
+    </label>
+</section>
+
+<section class="extra-buttons">
+    <a href="https://ubuntu.com/tutorials/command-line-for-beginners" target="_blank">Learn More</a>
+    <a href="#commands">Back to Commands</a>
+</section>
+
+<footer>
+    <h3>Linux Beginner Notes</h3>
+    <p>Made as a simple practice website.</p>
+</footer>
+
+</body>
+</html>

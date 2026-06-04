@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef3f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+.taskbar {
+    background: #183b56;
+    text-align: center;
+    padding: 14px;
+}
+
+.taskbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: bold;
+}
+
+.taskbar a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 35px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.hero-text {
+    max-width: 620px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #183b56;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #4a5568;
+    margin-bottom: 22px;
+}
+
+.btn {
+    display: inline-block;
+    background: #1f7a4d;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #17613c;
+}
+
+.linux-image {
+    width: 170px;
+    max-width: 35%;
+}
+
+.commands {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #dce5ee;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.card i {
+    color: #1f7a4d;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #183b56;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #4a5568;
+}
+
+.terminal {
+    margin-top: 15px;
+    background: #17212b;
+    color: #8df7a7;
+    padding: 13px;
+    border-radius: 8px;
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+}
+
+.info-box,
+.practice-box,
+.extra-buttons {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.info-box,
+.practice-box {
+    background: white;
+    border: 1px solid #dce5ee;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.info-box h2,
+.practice-box h2 {
+    color: #183b56;
+    margin-bottom: 12px;
+}
+
+.info-box ul {
+    padding-left: 22px;
+    color: #4a5568;
+}
+
+.practice-box label {
+    display: block;
+    margin: 10px 0;
+    color: #4a5568;
+}
+
+.practice-box input {
+    margin-right: 8px;
+}
+
+.extra-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.extra-buttons a {
+    background: white;
+    color: #1f7a4d;
+    border: 1px solid #1f7a4d;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.extra-buttons a:hover {
+    background: #1f7a4d;
+    color: white;
+}
+
+footer {
+    margin-top: 35px;
+    padding: 25px;
+    text-align: center;
+    background: #183b56;
+    color: white;
+}
+
+footer p {
+    margin-top: 5px;
+    color: #d6e5f2;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .linux-image {
+        max-width: 160px;
+        width: 55%;
+    }
+}
